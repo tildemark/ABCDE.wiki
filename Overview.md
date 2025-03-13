@@ -1,55 +1,50 @@
-# Overview
+# Project Overview
 
-## All Business Centralized Data ERP System (ABCDE)
+## Introduction
 
-**ABCDE** is a full-featured ERP system designed to centralize and streamline business operations. This project is built using:
+Welcome to the **All Business Centralized Data ERP System (ABCDE)** project. This is a comprehensive **Enterprise Resource Planning (ERP)** system designed to streamline business processes by centralizing data and providing a robust API for various business modules.
 
-- **Backend:** CodeIgniter 4 (API)
-- **Frontend:** Next.js
-- **Database:** MySQL 8
-- **Containerization:** Docker
+## Tech Stack
 
-## Project Structure
+The project consists of two major components:
 
-Currently, the API is being developed under the main project folder. However, as the project progresses, the API will be moved into a dedicated `api/` folder. The frontend will be developed separately and integrated step by step.
+- **Backend API:** Built using **CodeIgniter 4 (CI4)**, running inside a **Docker** container.
+- **Frontend:** Developed using **Next.js**, which will interface with the API.
 
+The backend is designed as a **RESTful API**, allowing future scalability and seamless integration with the frontend and other services.
+
+## Project Roadmap
+
+The development of ABCDE will proceed in phases, with each module being implemented piece by piece. The initial focus is on setting up and ensuring the API runs correctly.
+
+### Current Phase
+- Setting up the **API** using **CodeIgniter 4**.
+- Ensuring the **Docker** container runs properly.
+- Preparing for future API restructuring under the `api/` directory.
+
+### Future Phases
+- Implementing **database migrations** and refining the schema.
+- Developing **frontend modules** using **Next.js**.
+- Structuring API authentication and authorization.
+- Integrating additional **ERP modules** (inventory, HR, finance, etc.).
+- Establishing a **CI/CD pipeline** for automated deployment.
+
+## Folder Structure (Planned)
 ```
-/abcde
-  ├── api/ (Planned location for API)
-  ├── frontend/ (Planned Next.js frontend)
-  ├── docker/ (Docker configurations)
-  ├── database/ (SQL migrations, seeders, backups)
-  ├── .env (Environment variables)
-  ├── INSTALLATION.md (Setup guide)
-  ├── README.md (Project summary)
+abcde/
+│── api/           # Will house the API (currently in root directory)
+│── frontend/      # Next.js frontend (to be developed)
+│── docker/        # Docker-related configurations
+│── database/      # Database migrations and seeders
+│── docs/          # Documentation and Wiki resources
+│── .github/       # CI/CD configurations (future setup)
 ```
 
-## Development Roadmap
+## Contribution Guidelines
 
-### Phase 1: API Setup (Current Focus)
+- Use **GitHub Issues** for tracking bugs and feature requests.
+- Follow **CodeIgniter 4** best practices for API development.
+- Ensure **Docker compatibility** for deployment consistency.
 
-- Set up CodeIgniter 4 API in a Docker container
-- Ensure it runs properly with required dependencies
-- Establish authentication (e.g., Firebase JWT)
+Stay tuned as new components are built and integrated!
 
-### Phase 2: API Expansion
-
-- Develop core ERP modules piece by piece (HR, Accounting, Inventory, etc.)
-- Implement role-based access control (RBAC)
-- Optimize database queries and indexing
-
-### Phase 3: Frontend Development
-
-- Set up Next.js frontend
-- Connect it with the API
-- Implement responsive UI/UX
-
-### Phase 4: Deployment & Optimization
-
-- Deploy to cloud (AWS, DigitalOcean, etc.)
-- Set up CI/CD pipelines
-- Performance tuning and security enhancements
-
----
-
-Next: [[Installation Guide](https://chatgpt.com/c/Installation-Guide)](./Installation-Guide)

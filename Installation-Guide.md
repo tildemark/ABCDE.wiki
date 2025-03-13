@@ -77,3 +77,11 @@ docker exec -it abcde_app bash
 ## Next Steps
 Once the API is up and running, the next phase will be developing individual ERP modules and structuring the API properly under the `api/` directory.
 
+## Placeholders for Future Setup
+- **Frontend Setup (Next.js)** - Instructions for setting up the frontend will be added later.
+- **Database Migrations** - Future updates will include more details on structuring and running migrations.
+- **Authentication & Authorization** - A security module will be integrated as the project progresses.
+- **CI/CD Pipeline** - Plans for automating deployment with GitHub Actions or another CI/CD tool.
+
+Stay tuned for updates as new components are developed!
+
